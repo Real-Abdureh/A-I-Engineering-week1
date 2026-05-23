@@ -1,0 +1,26 @@
+doc_id,original_text,cleaned_tokens,token_count
+1,The quick brown fox jumps over the lazy dog.,quick brown fox jumps lazy dog,6
+2,Artificial intelligence is transforming the way we work and live.,artificial intelligence transforming way work live,6
+3,Scientists have discovered a new species of deep-sea fish near the Pacific Rim.,scientists discovered new species deep sea fish near pacific rim,10
+4,The stock market closed higher on Tuesday amid positive earnings reports.,stock market closed higher tuesday amid positive earnings reports,9
+5,A new study suggests that regular exercise can improve mental health significantly.,new study suggests regular exercise improve mental health significantly,9
+6,The president signed the new climate bill into law after months of debate.,president signed new climate bill law months debate,8
+7,Heavy rainfall caused flooding across several regions in the south.,heavy rainfall caused flooding across several regions south,8
+8,Tech giants are investing billions in quantum computing research.,tech giants investing billions quantum computing research,7
+9,The film won three Academy Awards including Best Picture and Best Director.,film won three academy awards including best picture best director,10
+10,Local farmers are struggling due to prolonged drought conditions this summer.,local farmers struggling due prolonged drought conditions summer,8
+11,Researchers developed a vaccine that shows 90% efficacy in early trials.,researchers developed vaccine shows efficacy early trials,7
+12,The city council approved a new public transportation plan for the metro area.,city council approved new public transportation plan metro area,9
+13,An archaeological team unearthed ancient coins dating back to the Roman Empire.,archaeological team unearthed ancient coins dating back roman empire,9
+14,Electric vehicle sales have surpassed traditional car sales in several markets.,electric vehicle sales surpassed traditional car sales several markets,9
+15,A major cyberattack disrupted services at multiple government agencies overnight.,major cyberattack disrupted services multiple government agencies overnight,8
+16,The basketball team clinched the championship title in an overtime thriller.,basketball team clinched championship title overtime thriller,7
+17,Rising inflation is putting pressure on household budgets across the country.,rising inflation putting pressure household budgets across country,8
+18,A record number of tourists visited the national park during the holiday weekend.,record number tourists visited national park holiday weekend,8
+19,The tech startup raised $50 million in its latest funding round.,tech startup raised million latest funding round,7
+20,New guidelines recommend reducing sugar intake to lower diabetes risk.,new guidelines recommend reducing sugar intake lower diabetes risk,9
+21,Astronauts completed a six-hour spacewalk to repair the space station's solar panels.,astronauts completed six hour spacewalk repair space station solar panels,10
+22,The novel topped bestseller lists in over twenty countries simultaneously.,novel topped bestseller lists twenty countries simultaneously,7
+23,Police arrested three suspects in connection with the downtown bank robbery.,police arrested three suspects connection downtown bank robbery,8
+24,Community volunteers planted over a thousand trees in the city park last weekend.,community volunteers planted thousand trees city park last weekend,9
+25,The university announced a new scholarship programme for first-generation students.,university announced new scholarship programme first generation students,8
